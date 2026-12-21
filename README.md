@@ -1,12 +1,15 @@
-# Stockroom Check
+# Earlier TWW chatbot
 
-Check what landed at the dock against what was expected, then compare inventory
-exports to see what changed. Stockroom Check works locally with CSV files and
-Python's standard library.
+This repository began with a small chatbot that accepts a product question and
+returns an answer about tires, wheels or rims. The later LIMA project covers
+inventory search and wholesale order requests. It has its own case study.
 
-- [Run the sample receiving audit](stockroom-check/README.md#receiving-audit)
-- [Compare two inventory snapshots](stockroom-check/README.md#inventory-snapshot-comparison)
-- [Use the receiving-audit skill](stockroom-check/skills/audit-warehouse-receiving/SKILL.md)
-- [Audit supplier quotes](stockroom-check/skills/audit-supplier-quotes/SKILL.md)
+- [LIMA case study](https://github.com/sickmadgg/iftyazad-portfolio/blob/main/case-studies/lima.md)
+- [Published coverage of LIMA](https://channellife.co.nz/story/tww-launches-ai-chat-assistant-for-tyre-wholesale-orders)
 
-The repository also contains the [original chatbot](server.js).
+## Stockroom Check
+
+The home for Stockroom Check is [tire-ops-toolkit](https://github.com/sickmadgg/tire-ops-toolkit).
+
+The [earlier Stockroom Check folder](stockroom-check/) includes the sample reports
+and the original public versions of the receiving and supplier-quote skills.
