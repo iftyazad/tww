@@ -75,6 +75,21 @@ The [skill](skills/audit-warehouse-receiving/SKILL.md) guides an agent through
 mapping exports, running the audit, and preparing an exception handoff. It also
 covers the case where the source is missing the fields needed for an exact match.
 
+## Supplier-quote skill
+
+Use [Audit Supplier Quotes](skills/audit-supplier-quotes/SKILL.md) to compare
+offers against a catalog, reconcile quoted fees, and flag prices below a chosen
+gross-margin floor. It runs locally and keeps a record for every submitted quote.
+
+```sh
+cd skills/audit-supplier-quotes
+python scripts/audit_quotes.py examples/catalog.csv examples/quotes.csv --minimum-margin 25
+```
+
+In the fictional example, two suppliers reach the same base price even though
+only one quote includes a fee. The report preserves both references and flags
+offers that use a different unit or currency.
+
 ## Tests
 
 ```sh

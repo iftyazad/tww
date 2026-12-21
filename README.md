@@ -7,5 +7,6 @@ Python's standard library.
 - [Run the sample receiving audit](stockroom-check/README.md#receiving-audit)
 - [Compare two inventory snapshots](stockroom-check/README.md#inventory-snapshot-comparison)
 - [Use the receiving-audit skill](stockroom-check/skills/audit-warehouse-receiving/SKILL.md)
+- [Audit supplier quotes](stockroom-check/skills/audit-supplier-quotes/SKILL.md)
 
 The repository also contains the [original chatbot](server.js).

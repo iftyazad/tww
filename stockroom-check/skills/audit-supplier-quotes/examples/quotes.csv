@@ -1,0 +1,8 @@
+supplier,quote_id,sku,currency,unit,quote_amount,price_basis,unit_fee
+Sample Supplier A,DEMO-101,0007,USD,EA,14.75,fee_included,1.25
+Sample Supplier B,DEMO-201,0007,USD,EA,13.50,base,1.25
+Sample Supplier A,DEMO-102,0018,USD,EA,18.25,fee_included,1.00
+Sample Supplier B,DEMO-202,0029,USD,EA,6.00,base,0
+Sample Supplier B,DEMO-203,0034,EUR,EA,12.50,base,0
+Sample Supplier A,DEMO-103,0077,USD,EA,11.20,base,0
+Sample Supplier A,DEMO-104,0034,USD,EA,2.00,fee_included,2.00
